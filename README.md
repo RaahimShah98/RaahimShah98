@@ -2,29 +2,29 @@
 <!-- sources: repos=personal-token, calendar=graphql+commits -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-dark.svg?v=20261215">
-  <img alt="Raahim Shah, Full-stack and computer-vision engineer" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-light.svg?v=20261215" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-dark.svg?v=20261216">
+  <img alt="Raahim Shah, Full-stack and computer-vision engineer" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-light.svg?v=20261216" width="100%">
 </picture>
 
-I build web products with React, TypeScript, PostgreSQL and Tailwind CSS, and computer-vision and machine-learning systems with YOLO, MediaPipe, TensorFlow and OpenCV. Several projects join the two: models running inside the browser, next to the interface that uses them.
+I build web products with React, PostgreSQL, TypeScript and Tailwind CSS, and computer-vision and machine-learning systems with YOLO, MediaPipe, TensorFlow and OpenCV. Several projects join the two: models running inside the browser, next to the interface that uses them.
 
 Currently going deeper into system design and software architecture. Open to React, Next.js and MERN engineering roles.
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/raahim-shah-7b6603213/).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-dark.svg?v=20261215">
-  <img alt="Contribution history: 1110 contributions since Sep 2021" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-light.svg?v=20261215" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-dark.svg?v=20261216">
+  <img alt="Contribution history: 1119 contributions since Sep 2021" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-light.svg?v=20261216" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-dark.svg?v=20261215">
-  <img alt="Technologies detected in each repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-light.svg?v=20261215" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-dark.svg?v=20261216">
+  <img alt="Technologies detected in each repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-light.svg?v=20261216" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-dark.svg?v=20261215">
-  <img alt="Language mix across repositories" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-light.svg?v=20261215" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-dark.svg?v=20261216">
+  <img alt="Language mix across repositories" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-light.svg?v=20261216" width="100%">
 </picture>
 
 ### Recent work
@@ -39,8 +39,8 @@ Reach me on [LinkedIn](https://www.linkedin.com/in/raahim-shah-7b6603213/).
 | [**Waste-Product-Classifier**](https://github.com/RaahimShah98/Waste-Product-Classifier) | Python notebook project built with TensorFlow and scikit-learn. | TensorFlow, scikit-learn | Dec 2024 |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-dark.svg?v=20261215">
-  <img alt="Timeline of every public repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-light.svg?v=20261215" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-dark.svg?v=20261216">
+  <img alt="Timeline of every public repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-light.svg?v=20261216" width="100%">
 </picture>
 
-<sub>Everything above is generated from the GitHub API and my repositories' code, refreshed daily. Figures include 29 private repositories, counted without names or details. Last run 15 Dec 2026.</sub>
+<sub>Everything above is generated from the GitHub API and my repositories' code, refreshed daily. Figures include 29 private repositories, counted without names or details. Last run 16 Dec 2026.</sub>
