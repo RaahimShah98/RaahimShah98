@@ -2,8 +2,8 @@
 <!-- sources: repos=personal-token, calendar=graphql+commits -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-dark.svg?v=20261218">
-  <img alt="Raahim Shah, Full-stack and computer-vision engineer" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-light.svg?v=20261218" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-dark.svg?v=20261219">
+  <img alt="Raahim Shah, Full-stack and computer-vision engineer" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-light.svg?v=20261219" width="100%">
 </picture>
 
 I build web products with React, PostgreSQL, TypeScript and Tailwind CSS, and computer-vision and machine-learning systems with YOLO, MediaPipe, TensorFlow and OpenCV. Several projects join the two: models running inside the browser, next to the interface that uses them.
@@ -13,34 +13,34 @@ Currently going deeper into system design and software architecture. Open to Rea
 Reach me on [LinkedIn](https://www.linkedin.com/in/raahim-shah-7b6603213/).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-dark.svg?v=20261218">
-  <img alt="Contribution history: 1125 contributions since Sep 2021" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-light.svg?v=20261218" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-dark.svg?v=20261219">
+  <img alt="Contribution history: 1134 contributions since Sep 2021" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-light.svg?v=20261219" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-dark.svg?v=20261218">
-  <img alt="Technologies detected in each repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-light.svg?v=20261218" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-dark.svg?v=20261219">
+  <img alt="Technologies detected in each repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-light.svg?v=20261219" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-dark.svg?v=20261218">
-  <img alt="Language mix across repositories" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-light.svg?v=20261218" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-dark.svg?v=20261219">
+  <img alt="Language mix across repositories" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-light.svg?v=20261219" width="100%">
 </picture>
 
 ### Recent work
 
 | Project | What it does | Built with | Last push |
 | :-- | :-- | :-- | :-- |
-| [**Linkdin-Sync**](https://github.com/RaahimShah98/Linkdin-Sync) | This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules. | React, PostgreSQL | Dec 2026 |
 | [**fitmaster-ai**](https://github.com/RaahimShah98/fitmaster-ai) | Next.js app built with the OpenAI API, MediaPipe, TensorFlow and Firebase. | Next.js, React, Tailwind CSS, Firebase, Chart.js | May 2025 |
 | [**AudioVerse**](https://github.com/RaahimShah98/AudioVerse) | Get transcirption from audio and extract keypoints from audio. | Next.js, React, Tailwind CSS, OpenAI API, Whisper | Apr 2025 |
 | [**Yolo-With-Next.tsx**](https://github.com/RaahimShah98/Yolo-With-Next.tsx) | Next.js app built with TensorFlow, ONNX Runtime and Node.js. | Next.js, React, Node.js, Tailwind CSS, TensorFlow | Feb 2025 |
 | [**Flower-Detection-using-YOLOv8**](https://github.com/RaahimShah98/Flower-Detection-using-YOLOv8) | This project involves developing a flower detection model using the YOLO (You Only Look Once) object detection framework. | YOLO, PyTorch, Roboflow | Jan 2025 |
 | [**Waste-Product-Classifier**](https://github.com/RaahimShah98/Waste-Product-Classifier) | Python notebook project built with TensorFlow and scikit-learn. | TensorFlow, scikit-learn | Dec 2024 |
+| [**OpenAI-Assistant-with-React.js**](https://github.com/RaahimShah98/OpenAI-Assistant-with-React.js) | React app built with the OpenAI API, Node.js and Express. | React, Node.js, Express, OpenAI API | Dec 2024 |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-dark.svg?v=20261218">
-  <img alt="Timeline of every public repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-light.svg?v=20261218" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-dark.svg?v=20261219">
+  <img alt="Timeline of every public repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-light.svg?v=20261219" width="100%">
 </picture>
 
-<sub>Everything above is generated from the GitHub API and my repositories' code, refreshed daily. Figures include 29 private repositories, counted without names or details. Last run 18 Dec 2026.</sub>
+<sub>Everything above is generated from the GitHub API and my repositories' code, refreshed daily. Figures include 30 private repositories, counted without names or details. Last run 19 Dec 2026.</sub>
