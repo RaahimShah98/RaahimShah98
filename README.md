@@ -2,45 +2,45 @@
 <!-- sources: repos=personal-token, calendar=graphql+commits -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-dark.svg?v=20261226">
-  <img alt="Raahim Shah, Full-stack and computer-vision engineer" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-light.svg?v=20261226" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-dark.svg?v=20261227">
+  <img alt="Raahim Shah, Full-stack and computer-vision engineer" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/hero-light.svg?v=20261227" width="100%">
 </picture>
 
-I build web products with React, PostgreSQL, TypeScript and Tailwind CSS, and computer-vision and machine-learning systems with YOLO, MediaPipe, TensorFlow and OpenCV. Several projects join the two: models running inside the browser, next to the interface that uses them.
+I build web products with React, PostgreSQL, TypeScript and Next.js, and computer-vision and machine-learning systems with YOLO, MediaPipe, TensorFlow and OpenCV. Several projects join the two: models running inside the browser, next to the interface that uses them.
 
 Currently going deeper into system design and software architecture. Open to React, Next.js and MERN engineering roles.
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/raahim-shah-7b6603213/).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-dark.svg?v=20261226">
-  <img alt="Contribution history: 1266 contributions since Sep 2021" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-light.svg?v=20261226" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-dark.svg?v=20261227">
+  <img alt="Contribution history: 1266 contributions since Sep 2021" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/skyline-light.svg?v=20261227" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-dark.svg?v=20261226">
-  <img alt="Technologies detected in each repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-light.svg?v=20261226" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-dark.svg?v=20261227">
+  <img alt="Technologies detected in each repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/stack-light.svg?v=20261227" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-dark.svg?v=20261226">
-  <img alt="Language mix across repositories" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-light.svg?v=20261226" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-dark.svg?v=20261227">
+  <img alt="Language mix across repositories" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/languages-light.svg?v=20261227" width="100%">
 </picture>
 
 ### Recent work
 
 | Project | What it does | Built with | Last push |
 | :-- | :-- | :-- | :-- |
-| [**fitmaster-ai**](https://github.com/RaahimShah98/fitmaster-ai) | Next.js app built with the OpenAI API, MediaPipe, TensorFlow and Firebase. | Next.js, React, Tailwind CSS, Firebase, Chart.js | May 2025 |
 | [**AudioVerse**](https://github.com/RaahimShah98/AudioVerse) | Get transcirption from audio and extract keypoints from audio. | Next.js, React, Tailwind CSS, OpenAI API, Whisper | Apr 2025 |
 | [**Yolo-With-Next.tsx**](https://github.com/RaahimShah98/Yolo-With-Next.tsx) | Next.js app built with TensorFlow, ONNX Runtime and Node.js. | Next.js, React, Node.js, Tailwind CSS, TensorFlow | Feb 2025 |
 | [**Flower-Detection-using-YOLOv8**](https://github.com/RaahimShah98/Flower-Detection-using-YOLOv8) | This project involves developing a flower detection model using the YOLO (You Only Look Once) object detection framework. | YOLO, PyTorch, Roboflow | Jan 2025 |
-| [**Waste-Product-Classifier**](https://github.com/RaahimShah98/Waste-Product-Classifier) | Python notebook project built with TensorFlow and scikit-learn. | TensorFlow, scikit-learn | Dec 2024 |
-| [**OpenAI-Assistant-with-React.js**](https://github.com/RaahimShah98/OpenAI-Assistant-with-React.js) | React app built with the OpenAI API, Node.js and Express. | React, Node.js, Express, OpenAI API | Dec 2024 |
+| [**Workout-Classification-Using-Mediapipe**](https://github.com/RaahimShah98/Workout-Classification-Using-Mediapipe) | Python notebook project built with MediaPipe, TensorFlow, OpenCV and scikit-learn. | MediaPipe, TensorFlow, OpenCV, scikit-learn | Sep 2024 |
+| [**Nutirtional-Supplement-Store-using-React-and-Firebase-Auth0**](https://github.com/RaahimShah98/Nutirtional-Supplement-Store-using-React-and-Firebase-Auth0) | Nutirtional Supplement Store using React and Firebase Auth0 | React, Firebase, Auth0 | Mar 2024 |
+| [**QuizAppGame-usin-React-and-MySQL-with-firebase-authentication**](https://github.com/RaahimShah98/QuizAppGame-usin-React-and-MySQL-with-firebase-authentication) | The "QuizAppGame using React and MySQL with Firebase authentication" is a modern and engaging web application designed for quizzing enthusiasts and learners. | React, Firebase, MySQL | Oct 2023 |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-dark.svg?v=20261226">
-  <img alt="Timeline of every public repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-light.svg?v=20261226" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-dark.svg?v=20261227">
+  <img alt="Timeline of every public repository" src="https://raw.githubusercontent.com/RaahimShah98/RaahimShah98/main/assets/profile/timeline-light.svg?v=20261227" width="100%">
 </picture>
 
-<sub>Everything above is generated from the GitHub API and my repositories' code, refreshed daily. Figures include 31 private repositories, counted without names or details. Last run 26 Dec 2026.</sub>
+<sub>Everything above is generated from the GitHub API and my repositories' code, refreshed daily. Figures include 31 private repositories, counted without names or details. Last run 27 Dec 2026.</sub>
